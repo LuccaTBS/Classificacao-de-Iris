@@ -88,15 +88,6 @@ python main.py
 O `main.py` imprime informações do dataset, as métricas, a análise do erro e os
 coeficientes do modelo, e abre os gráficos. Para explorar passo a passo, abra o
 notebook em `notebooks/`.
-
-## Notas sobre a conversão do notebook Colab
-
-O notebook original foi feito para rodar no Google Colab. Para funcionar como um
-projeto local/GitHub, foram feitos apenas os ajustes estritamente necessários:
-
-- Removida a montagem do Google Drive (`drive.mount`) e a busca de arquivos no Drive
-  (`os.walk`), que só fazem sentido dentro do Colab.
-- O caminho do dataset foi trocado do caminho absoluto do Google Drive para o
   caminho relativo local (`../data/iris.data` no notebook e `data/iris.data` no
   `main.py`).
 
